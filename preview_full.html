@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="format-detection" content="telephone=no">
+<title>邀请函 · 投资盖碗茶 链飞长安城</title>
+<style>
+  :root{
+    --blue:#0B6E9E; --green:#3EAE6E; --deep:#0A3C4C; --gold:#C19246; --gold-l:#E2C48C;
+    --paper:#F6FBF7; --ink:#12332E; --muted:#5F7D74; --line:rgba(18,51,46,.12);
+  }
+  *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+  html{-webkit-text-size-adjust:100%;}
+  body{background:var(--paper);color:var(--ink);
+    font-family:"Songti SC","STSong","SimSun",Georgia,serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+  .wrap{max-width:390px;margin:0 auto;background:var(--paper);position:relative;overflow:hidden;}
+
+  /* 封面 */
+  .cover{position:relative;background:#0B6E9E;}
+  .cover img{display:block;width:100%;height:auto;}
+  .cover .fade{position:absolute;left:0;right:0;bottom:-1px;height:16%;
+    background:linear-gradient(180deg,rgba(233,246,236,0),#E9F6EC);}
+
+  /* 日期区 */
+  .hero{background:linear-gradient(180deg,#E9F6EC 0%,#F6FBF7 62%,var(--paper) 100%);
+    padding:26px 30px 40px;text-align:center;position:relative;}
+  .hero .kicker{font-size:10px;letter-spacing:.5em;color:var(--green);margin-bottom:14px;}
+  .hero .date{font-family:-apple-system,"PingFang SC",sans-serif;font-weight:200;
+    font-size:46px;letter-spacing:.06em;color:var(--deep);line-height:1;}
+  .hero .date small{font-size:15px;font-weight:400;letter-spacing:.1em;color:var(--muted);margin-left:8px;}
+  .hero .when{font-size:13px;letter-spacing:.16em;color:var(--muted);margin-top:12px;}
+  .hero .rule{width:52px;height:1px;background:var(--gold);margin:22px auto;}
+  .hero .where{font-size:15px;line-height:2;letter-spacing:.04em;color:var(--ink);}
+  .hero .where b{display:block;font-size:17px;letter-spacing:.06em;font-weight:600;}
+  .hero .where small{font-size:11.5px;color:var(--muted);letter-spacing:.04em;}
+  .hint{margin-top:26px;font-size:10px;letter-spacing:.4em;color:rgba(18,51,46,.35);}
+  .hint i{display:block;width:1px;height:26px;background:linear-gradient(180deg,var(--green),transparent);
+    margin:8px auto 0;animation:drop 1.9s ease-in-out infinite;}
+  @keyframes drop{0%{transform:scaleY(.2);transform-origin:top;opacity:0}
+    45%{transform:scaleY(1);opacity:1}100%{transform:scaleY(1);transform-origin:bottom;opacity:0}}
+
+  section{padding:52px 32px;}
+  .sec-head{display:flex;align-items:center;gap:12px;margin-bottom:24px;}
+  .sec-head h2{font-size:18px;letter-spacing:.2em;font-weight:600;color:var(--deep);white-space:nowrap;}
+  .sec-head .ln{flex:1;height:1px;background:linear-gradient(90deg,rgba(62,174,110,.45),transparent);}
+  .sec-head .en{font-size:9px;letter-spacing:.28em;color:var(--green);opacity:.85;}
+
+  .preface{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .preface p{font-size:14.5px;line-height:2.15;color:#2A4A42;letter-spacing:.02em;text-indent:2em;margin-bottom:14px;}
+  .preface p:last-child{margin-bottom:0;}
+  .preface .hl{color:var(--gold);text-indent:0;text-align:center;font-size:15px;letter-spacing:.14em;margin-top:22px;}
+
+  .facts{background:var(--paper);}
+  .fact{display:flex;gap:16px;padding:17px 0;border-bottom:1px solid var(--line);}
+  .fact:last-child{border-bottom:0;}
+  .fact .k{flex:0 0 58px;font-size:11.5px;letter-spacing:.22em;color:var(--green);padding-top:4px;}
+  .fact .v{flex:1;font-size:14.5px;line-height:1.85;color:var(--ink);}
+  .fact .v small{display:block;font-size:11.5px;color:var(--muted);margin-top:3px;line-height:1.7;}
+
+  .agenda{background:#fff;border-top:1px solid var(--line);}
+  .tl{position:relative;}
+  .tl::before{content:"";position:absolute;left:64px;top:8px;bottom:10px;width:1px;background:rgba(62,174,110,.3);}
+  .ti{position:relative;padding:10px 0;}
+  .ti .t{width:56px;font-size:12px;color:var(--green);
+    font-family:-apple-system,"PingFang SC",sans-serif;font-variant-numeric:tabular-nums;letter-spacing:.02em;}
+  .ti .d{position:absolute;left:60.5px;top:16px;width:7px;height:7px;border-radius:50%;
+    background:#fff;border:1.5px solid var(--green);}
+  .ti.hi .d{background:var(--gold);border-color:var(--gold);box-shadow:0 0 0 4px rgba(193,146,70,.13);}
+  .ti .c{margin-left:24px;font-size:14px;line-height:1.7;color:#24443C;}
+  .ti .c b{color:var(--deep);font-weight:600;}
+  .ti .c em{font-style:normal;font-size:11.5px;color:var(--muted);display:block;margin-top:2px;}
+
+  .invite{background:linear-gradient(160deg,#0A3C4C 0%,#0B5E5A 55%,#2E8E5F 100%);text-align:center;
+    padding:56px 32px 50px;position:relative;overflow:hidden;}
+  .invite::after{content:"";position:absolute;left:-20%;right:-20%;bottom:-60px;height:150px;
+    background:radial-gradient(60% 100% at 50% 0%,rgba(255,255,255,.10),transparent 70%);}
+  .invite .big{font-size:24px;letter-spacing:.26em;color:#fff;line-height:1.8;position:relative;z-index:1;}
+  .invite .big em{font-style:normal;color:var(--gold-l);}
+  .invite .sml{font-size:12px;color:rgba(255,255,255,.7);letter-spacing:.14em;margin-top:16px;line-height:2;position:relative;z-index:1;}
+  .btn{display:inline-block;margin-top:28px;padding:14px 44px;border:1px solid var(--gold-l);
+    color:#0A3C4C;background:var(--gold-l);font-size:13px;letter-spacing:.3em;border-radius:2px;
+    position:relative;z-index:1;transition:.2s;}
+  .btn:active{background:#F0D9AE;}
+
+  footer{padding:30px 32px 44px;background:#0A3C4C;text-align:center;}
+  footer .tip{font-size:9.5px;letter-spacing:.34em;color:rgba(226,196,140,.55);margin-bottom:10px;}
+  footer .org{font-size:12px;line-height:2.1;color:rgba(255,255,255,.62);letter-spacing:.06em;}
+  footer .org b{display:block;font-size:13px;color:#fff;font-weight:500;letter-spacing:.1em;margin-bottom:2px;}
+
+  .rv{opacity:1;transform:none;transition:opacity .85s ease,transform .85s ease;}
+  .rv.in{opacity:1;transform:none;}
+
+  .toast{position:fixed;left:50%;bottom:60px;transform:translate(-50%,16px);background:rgba(10,60,76,.94);
+    color:#F2E3C6;font-size:13px;letter-spacing:.05em;padding:11px 20px;border-radius:3px;opacity:0;
+    pointer-events:none;transition:.3s;z-index:99;font-family:-apple-system,"PingFang SC",sans-serif;max-width:80%;text-align:center;}
+  .toast.on{opacity:1;transform:translate(-50%,0);}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="cover">
+    <img src="banner.jpg" alt="投资盖碗茶 · 链飞长安城">
+    <div class="fade"></div>
+  </header>
+
+  <div class="hero">
+    <div class="kicker">诚 邀 莅 临</div>
+    <div class="date">2026.12.04<small>星期五</small></div>
+    <div class="when">10:00 — 11:30　·　09:30 签到</div>
+    <div class="rule"></div>
+    <div class="where">
+      <b>西安海荣 JW 万豪酒店</b>
+      一楼 永宁 1 厅
+      <small>西安市未央区凤城八路 168 号</small>
+    </div>
+    <div class="hint">向下滑动<i></i></div>
+  </div>
+
+  <section class="preface">
+    <div class="sec-head rv"><h2>前 言</h2><span class="ln"></span><span class="en">PREFACE</span></div>
+    <p class="rv">西安，关中平原城市群核心，科教资源富集，航空航天产业积淀深厚；金堂，坐拥成都唯一 A1 类通用机场与 1652 平方公里川内最大低空空域。</p>
+    <p class="rv">一城之所能造，一地之所能飞。本次活动旨在搭建金堂与西安低空经济、航空航天领域企业、科研机构及行业组织的对接平台，推动研发制造优势与空域资源、机场载体、试飞保障能力高效衔接。</p>
+    <p class="hl rv">谨此致函　诚邀拨冗莅临</p>
+  </section>
+
+  <section class="facts">
+    <div class="sec-head rv"><h2>活动信息</h2><span class="ln"></span><span class="en">DETAILS</span></div>
+    <div class="fact rv"><div class="k">时　间</div><div class="v">2026 年 12 月 4 日（星期五）10:00—11:30<small>09:30 开始签到</small></div></div>
+    <div class="fact rv"><div class="k">地　点</div><div class="v">西安海荣 JW 万豪酒店 · 一楼永宁 1 厅<small>陕西省西安市未央区凤城八路 168 号</small></div></div>
+    <div class="fact rv"><div class="k">规　模</div><div class="v">约 70 人<small>低空经济、通用航空、航空航天配套领域企业及机构代表</small></div></div>
+    <div class="fact rv"><div class="k">着　装</div><div class="v">商务正装<small>建议浅色上衣、深色下装</small></div></div>
+  </section>
+
+  <section class="agenda">
+    <div class="sec-head rv"><h2>活动议程</h2><span class="ln"></span><span class="en">AGENDA</span></div>
+    <div class="tl">
+      <div class="ti rv"><div class="t">09:30</div><div class="d"></div><div class="c">嘉宾签到 · 观看金堂宣传片</div></div>
+      <div class="ti rv"><div class="t">10:00</div><div class="d"></div><div class="c">介绍出席领导及参会嘉宾</div></div>
+      <div class="ti rv"><div class="t">10:05</div><div class="d"></div><div class="c"><b>金堂县投资环境推介</b><em>金堂县投资促进局</em></div></div>
+      <div class="ti rv"><div class="t">10:20</div><div class="d"></div><div class="c"><b>成都东锦产业投资集团推介</b><em>合作模式介绍</em></div></div>
+      <div class="ti rv"><div class="t">10:35</div><div class="d"></div><div class="c">西安低空经济代表企业主题分享</div></div>
+      <div class="ti rv"><div class="t">10:50</div><div class="d"></div><div class="c">总结交流 · 邀请企业赴金堂考察</div></div>
+      <div class="ti hi rv"><div class="t">10:55</div><div class="d"></div><div class="c"><b>企业闭门洽谈</b><em>至 11:30</em></div></div>
+    </div>
+  </section>
+
+  <section class="invite">
+    <div class="big rv">诚邀<em>拨冗莅临</em></div>
+    <div class="sml rv">共商合作 · 共谋发展<br>请于 12 月 2 日前回复确认</div>
+    <a class="btn rv" id="rsvp">回 执 确 认</a>
+  </section>
+
+  <footer>
+    <div class="tip">指 导 单 位</div>
+    <div class="org"><b>成都市投资促进局</b></div>
+    <div class="tip" style="margin-top:18px;">主 办 单 位</div>
+    <div class="org"><b>金堂县人民政府</b></div>
+    <div class="tip" style="margin-top:18px;">承 办 单 位</div>
+    <div class="org">成都东锦产业投资集团有限公司<br>金堂县投资促进局</div>
+  </footer>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);} });
+  },{threshold:.12});
+  document.querySelectorAll('.rv').forEach(function(el,i){
+    el.style.transitionDelay=(Math.min(i%4,3)*0.06)+'s'; io.observe(el);
+  });
+  function toast(t){var el=document.getElementById('toast');el.textContent=t;el.classList.add('on');
+    clearTimeout(el._t);el._t=setTimeout(function(){el.classList.remove('on');},2000);}
+  document.getElementById('rsvp').addEventListener('click',function(){
+    var phone='18608040868';
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(phone).then(function(){toast('已复制回执电话：'+phone);},
+        function(){toast('回执请联系：'+phone);});
+    }else{toast('回执请联系：'+phone);}
+  });
+})();
+</script>
+</body>
+</html>
